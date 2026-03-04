@@ -1,0 +1,21 @@
+<configutarion.xml>
+
+	<!-- "Acá van todos los assets que necesiten cargarse antes de comenzar cualquier acción.
+		 Por ejemplo, antes de mostrar el loader inicial, hay que cargarlo acá." -->
+	<group id="mainLoad">
+		<asset id="MiCaja" url="assets/MyBox.swf" deleteOnDemand="true"/>
+	</group>
+	
+	<!-- "Acá van todos los assets que deban cargarse luego de la carga principal.
+		Por ejemplo, los archivos que se van a cargar mientras se muestra el loader,
+		cargado en el módulo principal" -->
+	<group id="firstLoad">
+		
+	</group>
+</configutarion.xml>
+
+<!-- FORMATS.
+	<group id="[groupName]">
+		<asset id="[nameID]" url="[source]" (optional)deleteOnDemand="[true or false]" (optional)size="[size]"/>
+	</group>
+-->
